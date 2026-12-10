@@ -1,0 +1,44 @@
+body {
+    background-color: lightgray;
+    font-size: 18px;
+}
+
+p {
+    background-color: yellow;
+}
+
+.bg-paragraph-orange {
+    background-color: orange;
+}
+
+.font-color-blue {
+    color: blue;
+}
+
+#uniqueParagraph { 
+    font-weight: bold;
+}
+
+.unique-paragraph {
+    font-weight: normal !important;
+}
+
+input[type="text"] {
+    border: 2px solid red;
+}
+
+/* border-top: 2px;
+border-bottom: 1px;
+border-left: 3px;
+border-right: 1px; */
+/* border-style: double; 
+border-color: aqua; */
+
+.container>h2 {
+    font-weight: bolder;
+    color: white;
+}
+
+h2 + p {
+    border: 2px solid green;
+}
